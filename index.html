@@ -1,0 +1,544 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For the Girl I Love 💗</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow-x: hidden;
+    color: #a83265;
+    background:
+        radial-gradient(ellipse at 50% 35%, #fff5fa 0%, transparent 45%),
+        linear-gradient(135deg, #ffd0e5, #ffafd1, #ffe1ef, #f8b9dc);
+    background-size: 200% 200%;
+    animation: bgMove 10s ease infinite alternate;
+}
+
+@keyframes bgMove {
+    from { background-position: 0% 0%; }
+    to { background-position: 100% 100%; }
+}
+
+.container {
+    min-height: 100vh;
+    padding: 55px 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    position: relative;
+}
+
+.subtitle {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #c34d81;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(30px, 6vw, 52px);
+    font-weight: normal;
+    margin: 15px 0;
+    color: #c02d70;
+    text-shadow: 0 0 25px #ffffff;
+}
+
+.intro {
+    font-size: 16px;
+    color: #a84875;
+    margin-bottom: 45px;
+}
+
+/* CAKE */
+
+.cake-area {
+    position: relative;
+    width: 280px;
+    height: 290px;
+    margin: 0 auto 10px;
+    filter: drop-shadow(0 15px 20px rgba(180, 48, 111, 0.15));
+}
+
+.plate {
+    position: absolute;
+    width: 270px;
+    height: 22px;
+    bottom: 20px;
+    left: 5px;
+    border-radius: 50%;
+    background: linear-gradient(#fff6fc, #f4a9ce);
+    box-shadow: 0 5px 15px rgba(195, 64, 125, 0.2);
+}
+
+.cake-bottom {
+    position: absolute;
+    bottom: 42px;
+    left: 35px;
+    width: 210px;
+    height: 95px;
+    background: linear-gradient(180deg, #ffcae2, #f48ab9);
+    border-radius: 15px 15px 22px 22px;
+    box-shadow: inset 0 -8px 0 #e77eac;
+}
+
+.cake-top {
+    position: absolute;
+    bottom: 125px;
+    left: 35px;
+    width: 210px;
+    height: 65px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #fff4fa, #ffcee5);
+    border: 2px solid #f7b4d3;
+}
+
+.frosting {
+    position: absolute;
+    bottom: 115px;
+    left: 35px;
+    width: 210px;
+    height: 27px;
+    background: #fff0f8;
+    border-radius: 0 0 15px 15px;
+    z-index: 3;
+}
+
+.drip {
+    position: absolute;
+    width: 22px;
+    height: 32px;
+    background: #fff0f8;
+    border-radius: 0 0 15px 15px;
+}
+
+.drip:nth-child(1) { left: 30px; height: 27px; }
+.drip:nth-child(2) { left: 72px; height: 40px; }
+.drip:nth-child(3) { left: 120px; height: 24px; }
+.drip:nth-child(4) { left: 170px; height: 35px; }
+
+/* DECORATION */
+
+.berry {
+    position: absolute;
+    z-index: 4;
+    font-size: 22px;
+}
+
+.berry-one { left: 55px; bottom: 150px; }
+.berry-two { right: 55px; bottom: 150px; }
+.berry-three { left: 120px; bottom: 200px; }
+
+/* CANDLES */
+
+.candle {
+    position: absolute;
+    width: 15px;
+    height: 65px;
+    bottom: 160px;
+    border-radius: 5px 5px 2px 2px;
+    background: repeating-linear-gradient(
+        45deg,
+        #fff8fc,
+        #fff8fc 5px,
+        #f9b8d6 5px,
+        #f9b8d6 10px
+    );
+    z-index: 5;
+}
+
+.candle-one {
+    left: 83px;
+    height: 62px;
+}
+
+.candle-two {
+    left: 132px;
+    height: 82px;
+}
+
+.candle-three {
+    left: 182px;
+    height: 60px;
+}
+
+.wick {
+    position: absolute;
+    top: -7px;
+    left: 6px;
+    width: 3px;
+    height: 9px;
+    background: #704052;
+}
+
+/* FLAMES */
+
+.flame {
+    position: absolute;
+    width: 16px;
+    height: 25px;
+    top: -31px;
+    left: 0;
+    border-radius: 50%;
+    background: radial-gradient(
+        ellipse at 50% 70%,
+        #fff9b0 0%,
+        #ffbc55 35%,
+        #ff78a8 75%,
+        transparent 100%
+    );
+    transform-origin: bottom center;
+    animation: flicker 0.15s infinite alternate;
+    filter: drop-shadow(0 0 10px #ff9bcb);
+}
+
+@keyframes flicker {
+    from { transform: scale(1) rotate(-3deg); }
+    to { transform: scale(1.12) rotate(3deg); }
+}
+
+.flame.out {
+    animation: extinguish 0.5s forwards;
+}
+
+@keyframes extinguish {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    40% {
+        opacity: 0.5;
+        transform: scale(1.4);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0);
+    }
+}
+
+/* BUTTON */
+
+button {
+    margin-top: 20px;
+    padding: 15px 35px;
+    border: 1px solid #fff;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #ff78b5, #e74791);
+    color: white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(206, 54, 126, 0.35);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 12px 30px rgba(206, 54, 126, 0.5);
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: default;
+}
+
+/* LETTER */
+
+.letter {
+    display: none;
+    width: min(100%, 650px);
+    margin: 45px auto 20px;
+    padding: 35px 28px;
+    text-align: left;
+    line-height: 1.95;
+    font-size: 16px;
+    color: #833654;
+    background: rgba(255, 245, 251, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 25px;
+    box-shadow:
+        0 15px 45px rgba(190, 56, 116, 0.18),
+        inset 0 0 30px rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(12px);
+}
+
+.letter.show {
+    display: block;
+    animation: letterAppear 1.8s ease forwards;
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter h2 {
+    text-align: center;
+    font-weight: normal;
+    color: #d34283;
+    margin-top: 0;
+    margin-bottom: 28px;
+    font-size: 27px;
+}
+
+.letter p {
+    margin: 0 0 22px;
+}
+
+.signature {
+    text-align: center;
+    margin-top: 35px !important;
+    color: #d34283;
+    font-style: italic;
+    font-size: 18px;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    pointer-events: none;
+    z-index: 0;
+    animation: floatUp linear forwards;
+    opacity: 0;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% { opacity: 0.75; }
+    90% { opacity: 0.65; }
+    100% {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #bc4b7d;
+    opacity: 0.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 40px 14px;
+    }
+
+    .cake-area {
+        transform: scale(0.9);
+        margin-top: -10px;
+        margin-bottom: -5px;
+    }
+
+    .letter {
+        padding: 28px 21px;
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .letter h2 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="subtitle">A little celebration for you</div>
+
+    <h1>For the Girl I Love 💗</h1>
+
+    <div class="intro">
+        Make a wish, my love... ✨
+    </div>
+
+    <!-- CAKE -->
+    <div class="cake-area">
+
+        <div class="plate"></div>
+
+        <div class="cake-bottom"></div>
+
+        <div class="cake-top"></div>
+
+        <div class="frosting">
+            <div class="drip"></div>
+            <div class="drip"></div>
+            <div class="drip"></div>
+            <div class="drip"></div>
+        </div>
+
+        <div class="berry berry-one">🍓</div>
+        <div class="berry berry-two">🍓</div>
+        <div class="berry berry-three">💗</div>
+
+        <div class="candle candle-one">
+            <div class="wick"></div>
+            <div class="flame"></div>
+        </div>
+
+        <div class="candle candle-two">
+            <div class="wick"></div>
+            <div class="flame"></div>
+        </div>
+
+        <div class="candle candle-three">
+            <div class="wick"></div>
+            <div class="flame"></div>
+        </div>
+
+    </div>
+
+    <button id="blowButton" onclick="blowCandles()">
+        Tiup Lilin 🕯️
+    </button>
+
+    <!-- LETTER -->
+    <div class="letter" id="letter">
+
+        <h2>Happy Birthday, Sayangku ❤️</h2>
+
+        <p>
+        Azeek udah 21 tahun, udah makin dewasa aja umurnya,
+        doa terbaik untuk kamu sayangg, semoga yang kamu impikan semuanya,
+        menjadi kenyataan dan membawa kebahagiaan yaa🤗🤗
+        </p>
+
+        <p>
+        Ohh iyaa kamu dikit lagi udah mau masuk fase bikin skripsi yaa,
+        Semoga aku bisa bantu kamu ya, dan kita bisa sama-sama belajar, karena
+        aku tau jadi anak pertama itu berat😁
+        </p>
+
+        <p>
+        Semoga semua doa yang kamu simpan diam-diam satu per satu
+        menjadi nyata. Semoga kamu selalu sehat, bahagia,
+        dan dikelilingi hal-hal baik.
+        </p>
+
+        <p>
+        Semoga hubungan kita selalu saling mendukung yaaa sayangg,
+        Semoga kita bisa terus bersama sampai menikah 👰‍♀️🤵‍♂️aamiinnn.
+        Aku bangga punya pacar kayak kamuu yang sangat cantik dan funny.👫
+        </p>
+
+        <p>
+        Selamat bertambah usia, cintaku.
+        Aku nggak bisa menjanjikan hidup yang selalu sempurna,
+        tapi aku ingin terus berusaha menciptakan banyak alasan
+        untuk kita bahagia bersama.
+        </p>
+
+        <p>
+        I love you, more than these words can ever explain. 💕
+        </p>
+
+        <p class="signature">
+        With all my love, always. ❤️
+        </p>
+
+    </div>
+
+    <div class="footer">
+        MADE WITH LOVE, JUST FOR YOU 💌
+    </div>
+
+</div>
+
+<script>
+let alreadyBlown = false;
+
+function blowCandles() {
+    if (alreadyBlown) return;
+
+    alreadyBlown = true;
+
+    const button = document.getElementById("blowButton");
+    const flames = document.querySelectorAll(".flame");
+    const letter = document.getElementById("letter");
+
+    // Mematikan semua api lilin
+    flames.forEach(flame => {
+        flame.classList.add("out");
+    });
+
+    // Mengubah tulisan tombol
+    button.disabled = true;
+    button.innerText = "Happy Birthday, My Love ❤️";
+
+    // Memunculkan surat setelah lilin padam
+    setTimeout(() => {
+        letter.classList.add("show");
+
+        // Scroll otomatis menuju surat
+        setTimeout(() => {
+            letter.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }, 300);
+
+    }, 1000);
+
+    // Floating hearts
+    for (let i = 0; i < 24; i++) {
+        setTimeout(() => {
+            createHeart();
+        }, i * 350);
+    }
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+
+    const hearts = ["💗", "💕", "💖", "💘", "💞", "🌸"];
+
+    heart.innerText =
+        hearts[Math.floor(Math.random() * hearts.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (14 + Math.random() * 22) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+}
+
+// Floating hearts tetap berjalan sebelum lilin ditiup
+setInterval(createHeart, 1800);
+</script>
+
+</body>
+</html>
